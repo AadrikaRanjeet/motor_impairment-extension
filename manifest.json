@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Motor Impairements \u2014 Voice Web Controller (Prototype)",
+  "description": "Voice-first navigation prototype for users with motor impairments. Start simple: scroll, click, type using voice (Web Speech API).",
+  "version": "0.1",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Voice Controller"
+  },
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
